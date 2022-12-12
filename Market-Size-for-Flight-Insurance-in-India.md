@@ -2,6 +2,8 @@ Welcome to the How-to-estimate-online-flight-insurance-market-size-in-India wiki
 
 **Please estimate the market size (in terms of US Dollar value) of an online flight**
 **insurance business in India. Please clearly provide your calculations and assumptions.**
+
+
 As per report from https://www.statista.com/ website, over 188 Mn people have travelled using flight mode in India in 2022.
 If we assume, 
 a.	Around 40% of these people take travel insurance (gives me around 75.2 M people out of 188 M).
